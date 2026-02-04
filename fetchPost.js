@@ -17,4 +17,5 @@ async function buscarPost(id) {
 }
 
 // Pruebas
-buscarPost(1);   
+buscarPost(1);
+buscarPost(9999)   
