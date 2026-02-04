@@ -1,0 +1,12 @@
+dist
+build
+coverage
+.env
+.DS_Store
+.idea
+.vscode
+*.log
+*.tsbuildinfo
+package-lock.json
+yarn.lock
+node_modules/

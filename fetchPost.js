@@ -1,11 +1,12 @@
+const fetch = require('node-fetch');
 async function buscarPost(id) {
   try {
     // Uso de Template Literals para URL dinámica
     const url = `https://jsonplaceholder.typicode.com/posts/${id}`;
     const res = await fetch(url);
 
-    // Fetch no lanza error en 404, por eso validamos res.ok
-    if (!res.ok) throw new Error("Post inexistente");
+    // // Fetch no lanza error en 404, por eso validamos res.ok
+    // if (!res.ok) throw new Error("Post inexistente");
 
     const post = await res.json();
     
